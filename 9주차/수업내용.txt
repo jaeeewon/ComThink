@@ -1,0 +1,99 @@
+# dict
+
+- dictionary
+- {key: value}
+- 값을 검색할 때 오프셋을사용하지 않는다.
+- 순서 없음
+- 키로 값을 접근하는 자료구조
+- 변경 가능 (mutable)
+- dict라고 부른다.
+- key는 중복될 수 없고, 값은 중복 가능하다.
+
+## 선언
+1) {}
+2) dict()
+
+### 값이 있을 경우
+- {key: value}
+- dict(jan=1, feb=2, mar=3)
+    - jan 1=1 (공백 있으면 안 되고) // if 변수 명 유효x => 유효 x
+    - 예약어 안 되고
+
+## 항복 추가/변경
+- 키로 접근하는 방법(추가, 변경)
+
+## 값을 검색하기
+- in을 사용해서 유효한 키 검색
+- <dict>.get('key', <default>)
+
+## 내용 조회: 키, 값, 전체
+keys(), values(), items()
+- 순회할 때 사용한다.
+- 리스트컴프리헨션에서도 많이 사용
+- 그냥 딕셔너리 순회하면 키값만
+
+- 딕셔너리 크기 확인: len()
+
+## 딕셔너리 결합하기
+- c = {**a, **b} // 할당 필요 o
+- <a>.update(<dict>) # a가 업데이트되는 방식 // 할당 필요x
+
+## 삭제하기
+del
+.pop(<key>) # value가 반환되고 삭제된다. // 키 없으면 에러
+.clear()
+= {}
+
+## 복사하기
+- 얕은 복사
+- 깊은 복사
+
+## 비교하기
+- 같고 다름만 가능함
+
+## 딕셔너리 컴프리헨션
+[a for a in <iter>]
+{a: b for (a, b) in <iter>} // a b 항상 다를 필요 없음
+{a: b for (a, b) in zip/enumerate<iter><iter>} // zip/enum 힘을 빌려서 ㄱㄴ
+
+# Q.
+{알파벳: 횟수}
+l, e, t, r, s
+word = 'letters'
+
+{a: word.count(a) for a in set(word)}
+
+# Q1.
+vowels = 'aeiou'
+word = 'onomatopeoia'
+{a: 2, e: 0}
+
+vowels = 'aeiou'
+word = 'onomatopeoia'
+{char: word.count(char) for char in word if char in vowels}
+
+출력 문자열과 주석은 똑같이x, 변수명과 인덴트는 그대로(단, 동일하게 실행되면 문제x)
+
+Q2.
+users = {
+    'Theodore': {'user': 'Theodore', 'age': 45},
+    'Roxanne': {'user': 'Roxanne', 'age': 15}
+}
+
+{'Theodore': 45}
+
+Q3.
+dial_codes = [
+    (86, 'China'),
+    (33, 'India'),
+    (22, 'USA')
+]
+
+{86: 'CHINA', ...}
+
+
+
+
+
+
+# Set

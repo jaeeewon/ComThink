@@ -1,0 +1,106 @@
+@charset "utf-8";
+
+body,pre{ font-size: 12px }
+
+
+#bar{
+	color: #666;
+	border-bottom: 1px solid #ddd;
+	background-color: #fcfcfc;
+	padding: 8px 0 5px;
+	box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+#bar .delete-btn{
+	margin-left: 20px;
+	cursor: pointer;
+	background-color: #eee;
+	border-radius: 5px;
+	padding: 5px 5px 3px 5px;
+}
+
+#wrap{
+	overflow: auto;
+}
+
+#linenumber{
+	color: #666;
+	padding-top: 10px;
+	padding-right: 10px;
+	border-right: 1px solid #ccc;
+	font-family: Consolas, "Liberation Mono", Menlo, Courier, monospace;
+}
+
+#linenumber ol{
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+#linenumber ol li{
+	margin: 0;
+	padding: 0;
+
+	width: 45px;
+	height: 14px;
+	text-align: right;
+}
+
+#text-area #code-text{
+	margin: 0;
+	padding: 10px 7px;
+	tab-size: 4;
+	font-family: Consolas, "Liberation Mono", Menlo, Courier, monospace;
+}
+
+#text-area #code-text div{
+	word-break: normal;
+	word-wrap: normal;
+	white-space: pre;
+	min-width: 1px;
+	height: 14px;
+}
+
+#popup{
+	visibility: hidden;
+}
+
+#popup .content{
+	position: absolute;
+
+	background-color: white;
+	border: 1px solid #ccc;
+	border-radius: 3px;
+	z-index: 9;
+	box-shadow: 2px 2px 6px rgba(0,0,0,0.1), -2px -2px 6px rgba(0,0,0,0.1);
+
+    width: 440px;
+    left: 50%;
+    margin-left: -220px;
+    padding: 20px;
+    top: 30%;
+    font-size: 14px;
+    line-height: 1.3;
+}
+
+#popup .content button {
+	width: 100px;
+	font-size: 14px;
+	padding: 7px;
+    border-radius: 5px;
+}
+
+#popup .mask{
+	position: fixed;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.4);
+	top: 0;
+	left: 0;
+}
+
+footer {
+	background-color: white;
+	padding: 3px 0 8px 0;
+	text-align: center;
+}
